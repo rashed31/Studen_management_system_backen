@@ -19,7 +19,7 @@ class StudentRepository:
 
 
     # single student search by std_roll
-    def get_student(self, roll:str):
+    def git remote remove originget_student(self, roll:str):
         return self.connection.query(Student).filter(Student.std_roll == roll ).first()
 
 
